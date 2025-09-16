@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+.env
+
+# Node
+node_modules/
+apps/frontend/node_modules/
+*.log
+dist/
+apps/frontend/dist/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Coverage / reports
+htmlcov/
+.coverage*
+.pytest_cache/
+
+# Terraform
+*.tfstate*
+.terraform/
